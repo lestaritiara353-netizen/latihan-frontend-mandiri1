@@ -18,7 +18,8 @@ function App() {
         <div>
           <h1> Hello! aku lagi ngerjain proyek latihan frontend 1. </h1>
           <p>
-             Saya sedang belajar React dan TypeScript mengikuti panduan PKL.
+              Saya sedang belajar React dan TypeScript mengikuti panduan PKL.
+              Project ini dibuat sebagai latihan pengembangan frontend.
           </p>
         </div>
         <button
