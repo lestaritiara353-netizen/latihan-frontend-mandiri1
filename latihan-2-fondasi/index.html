@@ -4,17 +4,25 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <meta
       name="description"
-      content="Website latihan HTML, CSS, JavaScript, dan TypeScript."
+      content="TIARVA Frontend Learning - Belajar HTML, CSS, JavaScript, dan TypeScript."
     />
-    <title>Belajar Frontend - Tiara</title>
+
+    <meta name="theme-color" content="#1746A2" />
+
+    <title>TIARVA | Frontend Learning</title>
   </head>
 
   <body>
+    <!-- Header -->
     <header class="header">
       <div class="container header-content">
-        <h1>Frontend Learning</h1>
+        <a href="#beranda" class="brand">
+          <h1>TIARVA</h1>
+          <span>Frontend Learning</span>
+        </a>
 
         <nav aria-label="Navigasi utama">
           <a href="#beranda">Beranda</a>
@@ -25,70 +33,105 @@
     </header>
 
     <main>
+      <!-- Hero -->
       <section id="beranda" class="hero container">
-        <h2>Halo, Selamat Datang!</h2>
-        <p>
-          Ini adalah project latihan dasar HTML, CSS,
-          JavaScript, dan TypeScript.
-        </p>
+        <div class="hero-content">
+          <span class="hero-label">
+            BUILDING DIGITAL EXPERIENCES
+          </span>
+
+          <h2>Halo, Selamat Datang!</h2>
+
+          <p>
+            Ini adalah project latihan dasar HTML, CSS,
+            JavaScript, dan TypeScript.
+          </p>
+        </div>
       </section>
 
-      <section id="materi" class="container">
-        <h2>Materi Pembelajaran</h2>
+      <!-- Materi Pembelajaran -->
+      <section id="materi" class="container materials-section">
+        <div class="section-heading">
+          <span class="section-label">LEARNING MATERIALS</span>
+          <h2>Materi Pembelajaran</h2>
+          <p>
+            Pelajari dasar-dasar teknologi frontend melalui
+            beberapa materi berikut.
+          </p>
+        </div>
 
         <div class="cards">
           <article class="card">
+            <span class="card-number">01</span>
             <h3>HTML</h3>
             <p>Belajar struktur dan semantic HTML.</p>
           </article>
 
           <article class="card">
+            <span class="card-number">02</span>
             <h3>CSS</h3>
             <p>Belajar warna, layout, dan responsive design.</p>
           </article>
 
           <article class="card">
+            <span class="card-number">03</span>
             <h3>JavaScript</h3>
             <p>Belajar logika dan interaksi website.</p>
           </article>
 
           <article class="card">
+            <span class="card-number">04</span>
             <h3>TypeScript</h3>
             <p>Belajar tipe data dan pengecekan kode.</p>
           </article>
 
           <article class="card">
+            <span class="card-number">05</span>
             <h3>Flexbox & Grid</h3>
             <p>Belajar mengatur tata letak halaman.</p>
           </article>
 
           <article class="card">
+            <span class="card-number">06</span>
             <h3>Fetch API</h3>
             <p>Belajar mengambil data dari server.</p>
           </article>
         </div>
       </section>
 
+      <!-- API -->
       <section id="api" class="api-section container">
-        <h2>Data Pengguna dari API</h2>
+        <div class="api-content">
+          <span class="section-label">API INTEGRATION</span>
 
-        <p>
-          Klik tombol di bawah untuk mengambil data pengguna
-          dari server.
-        </p>
+          <h2>Data Pengguna dari API</h2>
 
-        <button id="load-users" type="button">
-          Muat Data Pengguna
-        </button>
+          <p>
+            Klik tombol di bawah untuk mengambil data pengguna
+            dari server.
+          </p>
 
-        <p id="api-status" aria-live="polite"></p>
+          <button id="load-users" type="button">
+            Muat Data Pengguna
+          </button>
 
-        <ul id="user-list"></ul>
+          <p id="api-status" aria-live="polite"></p>
+
+          <ul id="user-list"></ul>
+        </div>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
-      <p>&copy; 2026 Tiara - Project Latihan Frontend</p>
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <strong>TIARVA</strong>
+          <span>Building Digital Experiences</span>
+        </div>
+
+        <p>&copy; 2026 TIARVA. Frontend Learning Project.</p>
+      </div>
     </footer>
 
     <script type="module" src="/src/latihan.js"></script>
