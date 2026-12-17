@@ -1,0 +1,97 @@
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Website latihan HTML, CSS, JavaScript, dan TypeScript."
+    />
+    <title>Belajar Frontend - Tiara</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <h1>Frontend Learning</h1>
+
+        <nav aria-label="Navigasi utama">
+          <a href="#beranda">Beranda</a>
+          <a href="#materi">Materi</a>
+          <a href="#api">API</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="beranda" class="hero container">
+        <h2>Halo, Selamat Datang!</h2>
+        <p>
+          Ini adalah project latihan dasar HTML, CSS,
+          JavaScript, dan TypeScript.
+        </p>
+      </section>
+
+      <section id="materi" class="container">
+        <h2>Materi Pembelajaran</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3>HTML</h3>
+            <p>Belajar struktur dan semantic HTML.</p>
+          </article>
+
+          <article class="card">
+            <h3>CSS</h3>
+            <p>Belajar warna, layout, dan responsive design.</p>
+          </article>
+
+          <article class="card">
+            <h3>JavaScript</h3>
+            <p>Belajar logika dan interaksi website.</p>
+          </article>
+
+          <article class="card">
+            <h3>TypeScript</h3>
+            <p>Belajar tipe data dan pengecekan kode.</p>
+          </article>
+
+          <article class="card">
+            <h3>Flexbox & Grid</h3>
+            <p>Belajar mengatur tata letak halaman.</p>
+          </article>
+
+          <article class="card">
+            <h3>Fetch API</h3>
+            <p>Belajar mengambil data dari server.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="api" class="api-section container">
+        <h2>Data Pengguna dari API</h2>
+
+        <p>
+          Klik tombol di bawah untuk mengambil data pengguna
+          dari server.
+        </p>
+
+        <button id="load-users" type="button">
+          Muat Data Pengguna
+        </button>
+
+        <p id="api-status" aria-live="polite"></p>
+
+        <ul id="user-list"></ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Tiara - Project Latihan Frontend</p>
+    </footer>
+
+    <script type="module" src="/src/latihan.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
